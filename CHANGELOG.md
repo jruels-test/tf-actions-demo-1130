@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/jruels-test/tf-actions-demo-1130/compare/v0.1.0...v0.2.0) (2026-11-30)
+
+
+### Features
+
+* expose bucket tags ([#2](https://github.com/jruels-test/tf-actions-demo-1130/issues/2)) ([4c4a090](https://github.com/jruels-test/tf-actions-demo-1130/commit/4c4a090564f17239d3f9acb288f2f24b795c03b2))
+
 ## 0.1.0 (2026-11-30)
 
 
