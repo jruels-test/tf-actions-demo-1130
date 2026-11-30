@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/jruels-test/tf-actions-demo-1130/compare/v0.2.0...v0.2.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* keep db password out of the plan ([#4](https://github.com/jruels-test/tf-actions-demo-1130/issues/4)) ([9ea5d80](https://github.com/jruels-test/tf-actions-demo-1130/commit/9ea5d804351595de5b187c5550a3401aad413140))
+
 ## [0.2.0](https://github.com/jruels-test/tf-actions-demo-1130/compare/v0.1.0...v0.2.0) (2026-11-30)
 
 
